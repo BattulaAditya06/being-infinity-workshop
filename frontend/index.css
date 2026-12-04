@@ -1,3 +1,6 @@
+ body{
+    background-color: rgb(237, 233, 244);
+ }
  h4{
     color:rgb(35, 16, 86)
  }
@@ -8,6 +11,7 @@
     width: 300px;
     text-align: center;
     margin:auto;
+    margin-top: 70px;
     background-color: rgb(237, 233, 244);
 }
 
@@ -19,12 +23,24 @@
     padding: 10px ;
     width:70%;
     border-radius: 10px;
-    margin-botton: 10px;
-    
-
+    margin-bottom: 10px;
 }
 .card button:hover{
     background-color: rgb(20, 1, 61);
     color:white;
+    cursor: pointer;
+}
+
+.navbar{
+    background-color: rgb(164, 73, 213);
+    padding: 15px;
+    text-align: center;
+    border-radius:15px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    padding: 10px;
     cursor: pointer;
 }
